@@ -2,7 +2,7 @@
 <h3 align="center">Full Stack Developer | AI/LLM Enthusiast | Building intelligent, scalable systems</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F80ED&center=true&vCenter=true&width=650&lines=Full+Stack+%2B+AI%2FML+Developer;RAG+Pipelines+%7C+LangChain+%7C+Docker+%7C+Kubernetes;300%2B+LeetCode+Problems+Solved" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F80ED&center=true&vCenter=true&width=650&lines=Full+Stack+%2B+AI%2FML+Developer;RAG+Pipelines+%7C+LangChain+%7C+Docker+%7C+Kubernetes;500%2B+LeetCode+Problems+Solved" alt="Typing SVG" />
 </p>
 
 <p align="center">
